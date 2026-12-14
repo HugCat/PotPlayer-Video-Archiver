@@ -1,0 +1,18 @@
+# 用户隐私数据（包含本地路径与播放记录）
+config.json
+move_log.txt
+move_history.json
+
+# 旧版备份
+*.zip
+
+# Python 构建产物
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+.build_tmp/
+
+# WorkBuddy 工作区数据
+.workbuddy/
